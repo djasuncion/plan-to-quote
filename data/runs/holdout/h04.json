@@ -1,0 +1,93 @@
+{
+  "id": "h04",
+  "set": "holdout",
+  "model": "claude-opus-5-5",
+  "date": "2026-11-29T05:49:55.952Z",
+  "hashes": {
+    "prompt": "9a08134813099b9a84ebf95ae863d0f0c5fae01e7a378dc6b67dcf943a94b6f5",
+    "schema": "e29adfc644ed5aa355e123362c837a93507026aab07f574a16775604d3e6641d",
+    "priceList": "5fd4f8dce971050aa16175f54441a02f9559989ca840a16f9278f4f0d72b7cbf",
+    "request": "a866802ba52373b61330a3f2ff37028aa5b0c8d5dfef1d155bb74ab4239d1945"
+  },
+  "attempts": [
+    {
+      "output": {
+        "lines": [
+          {
+            "id": "L1",
+            "product": "business_card",
+            "sources": [
+              {
+                "quote": "300 business cards"
+              }
+            ],
+            "fields": [
+              {
+                "name": "quantity",
+                "value": null,
+                "source": {
+                  "quote": "300"
+                },
+                "question": "We print business cards in quantities of 250, 500 or 1000; which would you like instead of 300?",
+                "suggested": null
+              },
+              {
+                "name": "sides",
+                "value": 1,
+                "source": {
+                  "quote": "single sided"
+                },
+                "question": null,
+                "suggested": null
+              }
+            ]
+          },
+          {
+            "id": "L2",
+            "product": "poster",
+            "sources": [
+              {
+                "quote": "5 posters in satin, 11x17"
+              }
+            ],
+            "fields": [
+              {
+                "name": "quantity",
+                "value": 5,
+                "source": {
+                  "quote": "5 posters"
+                },
+                "question": null,
+                "suggested": null
+              },
+              {
+                "name": "size",
+                "value": null,
+                "source": {
+                  "quote": "11x17"
+                },
+                "question": "We print posters in 18x24 or 24x36 inches; which size would you like instead of 11x17?",
+                "suggested": null
+              },
+              {
+                "name": "stock",
+                "value": "satin",
+                "source": {
+                  "quote": "satin"
+                },
+                "question": null,
+                "suggested": null
+              }
+            ]
+          }
+        ],
+        "rush": {
+          "value": false,
+          "source": null
+        },
+        "notes": []
+      },
+      "errors": []
+    }
+  ]
+}

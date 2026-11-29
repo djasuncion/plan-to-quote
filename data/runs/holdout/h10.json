@@ -1,0 +1,100 @@
+{
+  "id": "h10",
+  "set": "holdout",
+  "model": "claude-opus-5-5",
+  "date": "2026-11-29T05:50:47.990Z",
+  "hashes": {
+    "prompt": "9a08134813099b9a84ebf95ae863d0f0c5fae01e7a378dc6b67dcf943a94b6f5",
+    "schema": "e29adfc644ed5aa355e123362c837a93507026aab07f574a16775604d3e6641d",
+    "priceList": "5fd4f8dce971050aa16175f54441a02f9559989ca840a16f9278f4f0d72b7cbf",
+    "request": "6e4d8beaf8e0e3885d5faba672cb1af6c9a12678dba1152f4c746a40649ba1c5"
+  },
+  "attempts": [
+    {
+      "output": {
+        "lines": [
+          {
+            "id": "L1",
+            "product": "banner",
+            "sources": [
+              {
+                "x": 0.28,
+                "y": 0.36,
+                "width": 0.152,
+                "height": 0.052
+              }
+            ],
+            "fields": [
+              {
+                "name": "quantity",
+                "value": 1,
+                "source": {
+                  "x": 0.28,
+                  "y": 0.364,
+                  "width": 0.021,
+                  "height": 0.048
+                },
+                "question": null,
+                "suggested": null
+              },
+              {
+                "name": "width",
+                "value": null,
+                "source": {
+                  "x": 0.28,
+                  "y": 0.436,
+                  "width": 0.19,
+                  "height": 0.06
+                },
+                "question": "Please confirm the banner width in inches: is it 96 inches wide?",
+                "suggested": 96
+              },
+              {
+                "name": "height",
+                "value": null,
+                "source": {
+                  "x": 0.478,
+                  "y": 0.445,
+                  "width": 0.167,
+                  "height": 0.055
+                },
+                "question": "Please confirm the banner height in inches: is it 36 inches tall?",
+                "suggested": 36
+              },
+              {
+                "name": "material",
+                "value": null,
+                "source": {
+                  "x": 0.28,
+                  "y": 0.51,
+                  "width": 0.395,
+                  "height": 0.14
+                },
+                "question": "Would you like the banner in vinyl or mesh?",
+                "suggested": null
+              },
+              {
+                "name": "grommets",
+                "value": false,
+                "source": {
+                  "x": 0.278,
+                  "y": 0.665,
+                  "width": 0.225,
+                  "height": 0.062
+                },
+                "question": null,
+                "suggested": null
+              }
+            ]
+          }
+        ],
+        "rush": {
+          "value": false,
+          "source": null
+        },
+        "notes": []
+      },
+      "errors": []
+    }
+  ]
+}

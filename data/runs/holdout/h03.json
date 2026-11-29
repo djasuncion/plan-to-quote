@@ -1,0 +1,133 @@
+{
+  "id": "h03",
+  "set": "holdout",
+  "model": "claude-opus-5-5",
+  "date": "2026-11-29T05:49:46.410Z",
+  "hashes": {
+    "prompt": "9a08134813099b9a84ebf95ae863d0f0c5fae01e7a378dc6b67dcf943a94b6f5",
+    "schema": "e29adfc644ed5aa355e123362c837a93507026aab07f574a16775604d3e6641d",
+    "priceList": "5fd4f8dce971050aa16175f54441a02f9559989ca840a16f9278f4f0d72b7cbf",
+    "request": "dc8412964ac6971e2002cfddaa890cd9e3f22d55788440c05d9a1d39ae7f51e4"
+  },
+  "attempts": [
+    {
+      "output": {
+        "lines": [
+          {
+            "id": "L1",
+            "product": "sticker",
+            "sources": [
+              {
+                "quote": "300 stickers for the candle boxes"
+              }
+            ],
+            "fields": [
+              {
+                "name": "quantity",
+                "value": 300,
+                "source": {
+                  "quote": "300 stickers"
+                },
+                "question": null,
+                "suggested": null
+              },
+              {
+                "name": "width",
+                "value": 3,
+                "source": {
+                  "quote": "3 inches wide"
+                },
+                "question": null,
+                "suggested": null
+              },
+              {
+                "name": "height",
+                "value": 2,
+                "source": {
+                  "quote": "2 inches high"
+                },
+                "question": null,
+                "suggested": null
+              },
+              {
+                "name": "material",
+                "value": null,
+                "source": null,
+                "question": "Would you like the stickers on paper or vinyl?",
+                "suggested": null
+              }
+            ]
+          },
+          {
+            "id": "L2",
+            "product": "flyer",
+            "sources": [
+              {
+                "quote": "a couple hundred or so flyers"
+              }
+            ],
+            "fields": [
+              {
+                "name": "quantity",
+                "value": null,
+                "source": {
+                  "quote": "a couple hundred or so"
+                },
+                "question": "Exactly how many flyers would you like?",
+                "suggested": 200
+              },
+              {
+                "name": "size",
+                "value": "8.5x11",
+                "source": {
+                  "quote": "8.5x11"
+                },
+                "question": null,
+                "suggested": null
+              },
+              {
+                "name": "stock",
+                "value": "cover",
+                "source": {
+                  "quote": "cover stock"
+                },
+                "question": null,
+                "suggested": null
+              },
+              {
+                "name": "sides",
+                "value": 2,
+                "source": {
+                  "quote": "print on both sides"
+                },
+                "question": null,
+                "suggested": null
+              }
+            ]
+          }
+        ],
+        "rush": {
+          "value": false,
+          "source": null
+        },
+        "notes": [
+          {
+            "category": "product",
+            "text": "Customer asks for 40 enamel mugs with their logo.",
+            "source": {
+              "quote": "40 enamel mugs with our logo on"
+            }
+          },
+          {
+            "category": "delivery",
+            "text": "Customer asks for the whole order to be delivered to their unit at the old mill.",
+            "source": {
+              "quote": "can you deliver it all to us at the mill?"
+            }
+          }
+        ]
+      },
+      "errors": []
+    }
+  ]
+}

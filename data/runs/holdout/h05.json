@@ -1,0 +1,129 @@
+{
+  "id": "h05",
+  "set": "holdout",
+  "model": "claude-opus-5-5",
+  "date": "2026-11-29T05:50:03.950Z",
+  "hashes": {
+    "prompt": "9a08134813099b9a84ebf95ae863d0f0c5fae01e7a378dc6b67dcf943a94b6f5",
+    "schema": "e29adfc644ed5aa355e123362c837a93507026aab07f574a16775604d3e6641d",
+    "priceList": "5fd4f8dce971050aa16175f54441a02f9559989ca840a16f9278f4f0d72b7cbf",
+    "request": "56ae94642c351b5f0988116c4cc1636077f3e62525d8ec5455f3bbd39b7a5e9f"
+  },
+  "attempts": [
+    {
+      "output": {
+        "lines": [
+          {
+            "id": "L1",
+            "product": "sticker",
+            "sources": [
+              {
+                "quote": "Vinyl stickers to go on the paddles"
+              }
+            ],
+            "fields": [
+              {
+                "name": "quantity",
+                "value": 1200,
+                "source": {
+                  "quote": "1,200 of them"
+                },
+                "question": null,
+                "suggested": null
+              },
+              {
+                "name": "width",
+                "value": 2,
+                "source": {
+                  "quote": "2 in by 2 in"
+                },
+                "question": null,
+                "suggested": null
+              },
+              {
+                "name": "height",
+                "value": 2,
+                "source": {
+                  "quote": "2 in by 2 in"
+                },
+                "question": null,
+                "suggested": null
+              },
+              {
+                "name": "material",
+                "value": "vinyl",
+                "source": {
+                  "quote": "Vinyl stickers"
+                },
+                "question": null,
+                "suggested": null
+              }
+            ]
+          },
+          {
+            "id": "L2",
+            "product": "banner",
+            "sources": [
+              {
+                "quote": "Mesh banners for the jetty rail"
+              }
+            ],
+            "fields": [
+              {
+                "name": "quantity",
+                "value": 2,
+                "source": {
+                  "quote": "two of them, both the same"
+                },
+                "question": null,
+                "suggested": null
+              },
+              {
+                "name": "width",
+                "value": null,
+                "source": {
+                  "quote": "2.5 metres wide"
+                },
+                "question": "2.5 metres is not a whole number of inches (about 98.4), so what width in whole inches would you like for the banners?",
+                "suggested": null
+              },
+              {
+                "name": "height",
+                "value": null,
+                "source": {
+                  "quote": "70 cm tall"
+                },
+                "question": "70 cm is not a whole number of inches (about 27.6), so what height in whole inches would you like for the banners?",
+                "suggested": null
+              },
+              {
+                "name": "material",
+                "value": "mesh",
+                "source": {
+                  "quote": "Mesh banners"
+                },
+                "question": null,
+                "suggested": null
+              },
+              {
+                "name": "grommets",
+                "value": false,
+                "source": {
+                  "quote": "leave the grommets off"
+                },
+                "question": null,
+                "suggested": null
+              }
+            ]
+          }
+        ],
+        "rush": {
+          "value": false,
+          "source": null
+        },
+        "notes": []
+      },
+      "errors": []
+    }
+  ]
+}

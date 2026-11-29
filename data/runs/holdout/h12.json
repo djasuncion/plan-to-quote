@@ -1,0 +1,132 @@
+{
+  "id": "h12",
+  "set": "holdout",
+  "model": "claude-opus-5-5",
+  "date": "2026-11-29T05:51:06.766Z",
+  "hashes": {
+    "prompt": "9a08134813099b9a84ebf95ae863d0f0c5fae01e7a378dc6b67dcf943a94b6f5",
+    "schema": "e29adfc644ed5aa355e123362c837a93507026aab07f574a16775604d3e6641d",
+    "priceList": "5fd4f8dce971050aa16175f54441a02f9559989ca840a16f9278f4f0d72b7cbf",
+    "request": "6b25530237e01592435f1eaf176ddeeea00c5972b000556151e483efd2593bf1"
+  },
+  "attempts": [
+    {
+      "output": {
+        "lines": [
+          {
+            "id": "L1",
+            "product": "sticker",
+            "sources": [
+              {
+                "x": 0.47,
+                "y": 0.352,
+                "width": 0.215,
+                "height": 0.052
+              }
+            ],
+            "fields": [
+              {
+                "name": "quantity",
+                "value": null,
+                "source": {
+                  "x": 0.692,
+                  "y": 0.35,
+                  "width": 0.205,
+                  "height": 0.05
+                },
+                "question": "Exactly how many stickers would you like, since your list says 200 to 300?",
+                "suggested": null
+              },
+              {
+                "name": "width",
+                "value": null,
+                "source": {
+                  "x": 0.553,
+                  "y": 0.421,
+                  "width": 0.063,
+                  "height": 0.042
+                },
+                "question": "Please confirm the sticker width in inches: is it 2 inches?",
+                "suggested": 2
+              },
+              {
+                "name": "height",
+                "value": null,
+                "source": {
+                  "x": 0.65,
+                  "y": 0.418,
+                  "width": 0.066,
+                  "height": 0.044
+                },
+                "question": "Please confirm the sticker height in inches: is it 2 inches?",
+                "suggested": 2
+              },
+              {
+                "name": "material",
+                "value": "vinyl",
+                "source": {
+                  "x": 0.471,
+                  "y": 0.358,
+                  "width": 0.072,
+                  "height": 0.046
+                },
+                "question": null,
+                "suggested": null
+              }
+            ]
+          },
+          {
+            "id": "L2",
+            "product": "business_card",
+            "sources": [
+              {
+                "x": 0.473,
+                "y": 0.483,
+                "width": 0.236,
+                "height": 0.046
+              }
+            ],
+            "fields": [
+              {
+                "name": "quantity",
+                "value": 1000,
+                "source": {
+                  "x": 0.714,
+                  "y": 0.483,
+                  "width": 0.087,
+                  "height": 0.044
+                },
+                "question": null,
+                "suggested": null
+              },
+              {
+                "name": "sides",
+                "value": null,
+                "source": null,
+                "question": "Should the business cards be printed on one side or both sides?",
+                "suggested": null
+              }
+            ]
+          }
+        ],
+        "rush": {
+          "value": false,
+          "source": null
+        },
+        "notes": [
+          {
+            "category": "discount",
+            "text": "Customer asks for a 10% discount as a regular.",
+            "source": {
+              "x": 0.453,
+              "y": 0.612,
+              "width": 0.41,
+              "height": 0.058
+            }
+          }
+        ]
+      },
+      "errors": []
+    }
+  ]
+}

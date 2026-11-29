@@ -9,3 +9,4 @@ One line each, newest last: `YYYY-MM-DD: decision. Why.`
 2026-11-29: shadcn components were written from the registry JSON because the CLI failed on its nested npm call. MCP setup skipped, it needs the owner.
 2026-11-29: browser tests run on port 4204 against a plain static server (scripts/serve.ts). Vite refuses a second preview while one is open on 4104, and a static server also proves the build needs no host features.
 2026-11-29: a field the visitor edits loses its source highlight, and an empty job totals $0.00 with the words "No lines on this job".
+2026-11-29: image boxes were judged by eye by a fresh subagent after the final run, which returned counts only for the holdout.

@@ -14,7 +14,7 @@ Source spec: `docs/SPEC.md`, approved by the owner in commit e79ad3c.
 8. **final run:** freeze, run the holdout once, score.
 9. **report:** REPORT, README, changelog, handoff.
 
-Holdout is written by a subagent before any builder code exists, and checked by a second one.
+A subagent, started before any builder code was written, writes the holdout from the spec; a second one checks it.
 
 ## Dependencies
 
