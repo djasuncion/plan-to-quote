@@ -1,0 +1,43 @@
+{
+  "id": "h05",
+  "lines": [
+    {
+      "id": "L1",
+      "product": "sticker",
+      "fields": {
+        "quantity": 1200,
+        "width": 2,
+        "height": 2,
+        "material": "vinyl"
+      }
+    },
+    {
+      "id": "L2",
+      "product": "banner",
+      "fields": {
+        "quantity": 2,
+        "width": 96,
+        "height": 24,
+        "material": "mesh",
+        "grommets": false
+      }
+    }
+  ],
+  "questions": [
+    {
+      "line": "L2",
+      "field": "width",
+      "kind": "ambiguity",
+      "answer": 96
+    },
+    {
+      "line": "L2",
+      "field": "height",
+      "kind": "ambiguity",
+      "answer": 24
+    }
+  ],
+  "rush": false,
+  "notes": [],
+  "totalCents": 48960
+}

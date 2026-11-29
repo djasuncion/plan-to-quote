@@ -1,0 +1,43 @@
+{
+  "id": "h02",
+  "lines": [
+    {
+      "id": "L1",
+      "product": "flyer",
+      "fields": {
+        "quantity": 125,
+        "size": "5.5x8.5",
+        "stock": "text",
+        "sides": 1
+      }
+    },
+    {
+      "id": "L2",
+      "product": "banner",
+      "fields": {
+        "quantity": 1,
+        "width": 72,
+        "height": 36,
+        "material": "vinyl",
+        "grommets": true
+      }
+    }
+  ],
+  "questions": [
+    {
+      "line": "L1",
+      "field": "quantity",
+      "kind": "ambiguity",
+      "answer": 125
+    },
+    {
+      "line": "L2",
+      "field": "width",
+      "kind": "ambiguity",
+      "answer": 72
+    }
+  ],
+  "rush": true,
+  "notes": [],
+  "totalCents": 19891
+}

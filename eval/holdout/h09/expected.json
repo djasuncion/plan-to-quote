@@ -1,0 +1,38 @@
+{
+  "id": "h09",
+  "lines": [
+    {
+      "id": "L1",
+      "product": "sticker",
+      "fields": {
+        "quantity": 60,
+        "width": 2,
+        "height": 3,
+        "material": "paper"
+      }
+    }
+  ],
+  "questions": [
+    {
+      "line": "L1",
+      "field": "quantity",
+      "kind": "ambiguity",
+      "answer": 60
+    },
+    {
+      "line": "L1",
+      "field": "width",
+      "kind": "image_size",
+      "answer": 2
+    },
+    {
+      "line": "L1",
+      "field": "height",
+      "kind": "image_size",
+      "answer": 3
+    }
+  ],
+  "rush": false,
+  "notes": [],
+  "totalCents": 3000
+}

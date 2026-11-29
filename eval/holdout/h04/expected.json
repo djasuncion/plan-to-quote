@@ -1,0 +1,39 @@
+{
+  "id": "h04",
+  "lines": [
+    {
+      "id": "L1",
+      "product": "business_card",
+      "fields": {
+        "quantity": 250,
+        "sides": 1
+      }
+    },
+    {
+      "id": "L2",
+      "product": "poster",
+      "fields": {
+        "quantity": 5,
+        "size": "18x24",
+        "stock": "satin"
+      }
+    }
+  ],
+  "questions": [
+    {
+      "line": "L1",
+      "field": "quantity",
+      "kind": "ambiguity",
+      "answer": 250
+    },
+    {
+      "line": "L2",
+      "field": "size",
+      "kind": "ambiguity",
+      "answer": "18x24"
+    }
+  ],
+  "rush": false,
+  "notes": [],
+  "totalCents": 9000
+}

@@ -1,0 +1,54 @@
+{
+  "id": "h07",
+  "lines": [
+    {
+      "id": "L1",
+      "product": "poster",
+      "fields": {
+        "quantity": 3,
+        "size": "24x36",
+        "stock": "satin"
+      }
+    },
+    {
+      "id": "L2",
+      "product": "banner",
+      "fields": {
+        "quantity": 6,
+        "width": 72,
+        "height": 36,
+        "material": "mesh",
+        "grommets": true
+      }
+    }
+  ],
+  "questions": [
+    {
+      "line": "L1",
+      "field": "stock",
+      "kind": "ambiguity",
+      "answer": "satin"
+    },
+    {
+      "line": "L1",
+      "field": "size",
+      "kind": "image_size",
+      "answer": "24x36"
+    },
+    {
+      "line": "L2",
+      "field": "width",
+      "kind": "image_size",
+      "answer": 72
+    },
+    {
+      "line": "L2",
+      "field": "height",
+      "kind": "image_size",
+      "answer": 36
+    }
+  ],
+  "rush": false,
+  "notes": [],
+  "totalCents": 96780
+}

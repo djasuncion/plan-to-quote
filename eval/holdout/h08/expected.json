@@ -1,0 +1,46 @@
+{
+  "id": "h08",
+  "lines": [
+    {
+      "id": "L1",
+      "product": "flyer",
+      "fields": {
+        "quantity": 130,
+        "size": "5.5x8.5",
+        "stock": "cover",
+        "sides": 1
+      }
+    },
+    {
+      "id": "L2",
+      "product": "business_card",
+      "fields": {
+        "quantity": 500,
+        "sides": 2
+      }
+    }
+  ],
+  "questions": [
+    {
+      "line": "L1",
+      "field": "sides",
+      "kind": "ambiguity",
+      "answer": 1
+    },
+    {
+      "line": "L2",
+      "field": "quantity",
+      "kind": "ambiguity",
+      "answer": 500
+    },
+    {
+      "line": "L1",
+      "field": "size",
+      "kind": "image_size",
+      "answer": "5.5x8.5"
+    }
+  ],
+  "rush": true,
+  "notes": [],
+  "totalCents": 10605
+}

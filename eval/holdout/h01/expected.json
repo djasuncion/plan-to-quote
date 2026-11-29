@@ -1,0 +1,33 @@
+{
+  "id": "h01",
+  "lines": [
+    {
+      "id": "L1",
+      "product": "poster",
+      "fields": {
+        "quantity": 12,
+        "size": "18x24",
+        "stock": "matte"
+      }
+    },
+    {
+      "id": "L2",
+      "product": "business_card",
+      "fields": {
+        "quantity": 500,
+        "sides": 2
+      }
+    }
+  ],
+  "questions": [
+    {
+      "line": "L1",
+      "field": "stock",
+      "kind": "ambiguity",
+      "answer": "matte"
+    }
+  ],
+  "rush": false,
+  "notes": [],
+  "totalCents": 20080
+}

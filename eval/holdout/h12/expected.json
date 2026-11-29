@@ -1,0 +1,54 @@
+{
+  "id": "h12",
+  "lines": [
+    {
+      "id": "L1",
+      "product": "sticker",
+      "fields": {
+        "quantity": 250,
+        "width": 2,
+        "height": 2,
+        "material": "vinyl"
+      }
+    },
+    {
+      "id": "L2",
+      "product": "business_card",
+      "fields": {
+        "quantity": 1000,
+        "sides": 1
+      }
+    }
+  ],
+  "questions": [
+    {
+      "line": "L1",
+      "field": "quantity",
+      "kind": "ambiguity",
+      "answer": 250
+    },
+    {
+      "line": "L2",
+      "field": "sides",
+      "kind": "ambiguity",
+      "answer": 1
+    },
+    {
+      "line": "L1",
+      "field": "width",
+      "kind": "image_size",
+      "answer": 2
+    },
+    {
+      "line": "L1",
+      "field": "height",
+      "kind": "image_size",
+      "answer": 2
+    }
+  ],
+  "rush": false,
+  "notes": [
+    "discount"
+  ],
+  "totalCents": 11250
+}

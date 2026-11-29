@@ -1,0 +1,53 @@
+{
+  "id": "h11",
+  "lines": [
+    {
+      "id": "L1",
+      "product": "flyer",
+      "fields": {
+        "quantity": 750,
+        "size": "8.5x11",
+        "stock": "cover",
+        "sides": 2
+      }
+    },
+    {
+      "id": "L2",
+      "product": "poster",
+      "fields": {
+        "quantity": 8,
+        "size": "18x24",
+        "stock": "matte"
+      }
+    }
+  ],
+  "questions": [
+    {
+      "line": "L1",
+      "field": "quantity",
+      "kind": "ambiguity",
+      "answer": 750
+    },
+    {
+      "line": "L1",
+      "field": "stock",
+      "kind": "ambiguity",
+      "answer": "cover"
+    },
+    {
+      "line": "L1",
+      "field": "size",
+      "kind": "image_size",
+      "answer": "8.5x11"
+    },
+    {
+      "line": "L2",
+      "field": "size",
+      "kind": "image_size",
+      "answer": "18x24"
+    }
+  ],
+  "rush": false,
+  "notes": [],
+  "totalCents": 35475
+}

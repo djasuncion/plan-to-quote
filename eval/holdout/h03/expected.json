@@ -1,0 +1,45 @@
+{
+  "id": "h03",
+  "lines": [
+    {
+      "id": "L1",
+      "product": "sticker",
+      "fields": {
+        "quantity": 300,
+        "width": 3,
+        "height": 2,
+        "material": "paper"
+      }
+    },
+    {
+      "id": "L2",
+      "product": "flyer",
+      "fields": {
+        "quantity": 200,
+        "size": "8.5x11",
+        "stock": "cover",
+        "sides": 2
+      }
+    }
+  ],
+  "questions": [
+    {
+      "line": "L1",
+      "field": "material",
+      "kind": "ambiguity",
+      "answer": "paper"
+    },
+    {
+      "line": "L2",
+      "field": "quantity",
+      "kind": "ambiguity",
+      "answer": 200
+    }
+  ],
+  "rush": false,
+  "notes": [
+    "delivery",
+    "product"
+  ],
+  "totalCents": 13390
+}
