@@ -1,6 +1,6 @@
 # Spec: Plan-to-Quote V1
 
-Status: Draft, waiting for owner approval
+Status: Approved
 
 ## Objective
 
