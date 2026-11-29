@@ -1,5 +1,7 @@
 # Plan-to-Quote: case study and report
 
+A personal, non-commercial practice project in building with AI. Nothing is for sale.
+
 All data is invented demo data. Quoinbury Press is not a real printing shop.
 
 ## What it does
@@ -82,7 +84,7 @@ The layout was also checked in screenshots of a real Chromium window at 1280 px 
 
 ## Hosting
 
-Vercel Hobby, to be connected by the owner: Node 24, `npm run build`, output `dist/`. [Vercel's terms](https://vercel.com/legal/terms) limit Hobby to "personal or non-commercial use" and allow removal without notice. The parts read on 2026-11-29 did not define "commercial", and a site meant to win clients may count. The terms also allow AI training on Hobby content unless you opt out in account settings. The build uses no Vercel features. GitHub Pages is the fallback; [its terms](https://docs.github.com/en/site-policy/github-terms/github-terms-for-additional-products-and-features) name project showcases as its purpose.
+Vercel Hobby, to be connected by the owner: Node 24, `npm run build`, output `dist/`. This is a personal, non-commercial practice project (the owner's statement, 2026-11-29). [Vercel's terms](https://vercel.com/legal/terms) limit Hobby to "personal or non-commercial use". If the project's use becomes commercial, for example by promoting paid services, check the terms again; whether a monetized video changes this was not checked. The terms also allow AI training on Hobby content unless you opt out in account settings. The build uses no Vercel features.
 
 ## Blocked and skipped
 

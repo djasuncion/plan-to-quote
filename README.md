@@ -4,6 +4,9 @@ Turns a messy customer request into an itemized quote, and reprices it when the 
 
 **Status:** V1 built, not yet deployed. All shop, customer and price data is invented demo data.
 
+## Purpose
+A personal practice project in building apps and automations with AI. It is not commercial: nothing here is for sale and it is not built for any client. It may appear in a YouTube video. Where older documents (the spec and `AGENTS.md`) speak of a portfolio or of winning clients, this section replaces them.
+
 ## Problem
 Quoting from messages, photos and sketches is slow and easy to get wrong.
 
