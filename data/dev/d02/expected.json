@@ -1,0 +1,35 @@
+{
+  "id": "d02",
+  "lines": [
+    {
+      "id": "L1",
+      "product": "business_card",
+      "fields": {
+        "quantity": 500,
+        "sides": 2
+      }
+    },
+    {
+      "id": "L2",
+      "product": "poster",
+      "fields": {
+        "quantity": 10,
+        "size": "18x24",
+        "stock": "matte"
+      }
+    }
+  ],
+  "questions": [
+    {
+      "line": "L2",
+      "field": "quantity",
+      "kind": "ambiguity",
+      "answer": 10
+    }
+  ],
+  "rush": false,
+  "notes": [
+    "delivery"
+  ],
+  "totalCents": 17650
+}

@@ -1,0 +1,101 @@
+{
+  "id": "d02",
+  "set": "dev",
+  "model": "claude-opus-5-5",
+  "date": "2026-11-29T05:36:53.894Z",
+  "hashes": {
+    "prompt": "9a08134813099b9a84ebf95ae863d0f0c5fae01e7a378dc6b67dcf943a94b6f5",
+    "schema": "e29adfc644ed5aa355e123362c837a93507026aab07f574a16775604d3e6641d",
+    "priceList": "5fd4f8dce971050aa16175f54441a02f9559989ca840a16f9278f4f0d72b7cbf",
+    "request": "6a82826aaaecff4ebb8f71995263f1b5b514b74c22d45e1555940507d3859a5a"
+  },
+  "attempts": [
+    {
+      "output": {
+        "lines": [
+          {
+            "id": "L1",
+            "product": "business_card",
+            "sources": [
+              {
+                "quote": "500 business cards for the new hires"
+              }
+            ],
+            "fields": [
+              {
+                "name": "quantity",
+                "value": 500,
+                "source": {
+                  "quote": "500"
+                },
+                "question": null,
+                "suggested": null
+              },
+              {
+                "name": "sides",
+                "value": 2,
+                "source": {
+                  "quote": "double sided"
+                },
+                "question": null,
+                "suggested": null
+              }
+            ]
+          },
+          {
+            "id": "L2",
+            "product": "poster",
+            "sources": [
+              {
+                "quote": "some posters for the waiting room"
+              }
+            ],
+            "fields": [
+              {
+                "name": "quantity",
+                "value": null,
+                "source": {
+                  "quote": "some posters"
+                },
+                "question": "How many posters would you like?",
+                "suggested": null
+              },
+              {
+                "name": "size",
+                "value": "18x24",
+                "source": {
+                  "quote": "18x24"
+                },
+                "question": null,
+                "suggested": null
+              },
+              {
+                "name": "stock",
+                "value": "matte",
+                "source": {
+                  "quote": "matte"
+                },
+                "question": null,
+                "suggested": null
+              }
+            ]
+          }
+        ],
+        "rush": {
+          "value": false,
+          "source": null
+        },
+        "notes": [
+          {
+            "category": "delivery",
+            "text": "Customer asks for everything to be delivered to the clinic.",
+            "source": {
+              "quote": "could you deliver everything to the clinic?"
+            }
+          }
+        ]
+      },
+      "errors": []
+    }
+  ]
+}

@@ -1,0 +1,82 @@
+{
+  "id": "d08",
+  "set": "dev",
+  "model": "claude-opus-5-5",
+  "date": "2026-11-29T05:37:37.203Z",
+  "hashes": {
+    "prompt": "9a08134813099b9a84ebf95ae863d0f0c5fae01e7a378dc6b67dcf943a94b6f5",
+    "schema": "e29adfc644ed5aa355e123362c837a93507026aab07f574a16775604d3e6641d",
+    "priceList": "5fd4f8dce971050aa16175f54441a02f9559989ca840a16f9278f4f0d72b7cbf",
+    "request": "611ee3c0da5fc802562af4d390298009d0c1d86be1f4b4012256fc2eda80dbfd"
+  },
+  "attempts": [
+    {
+      "output": {
+        "lines": [
+          {
+            "id": "L1",
+            "product": "poster",
+            "sources": [
+              {
+                "x": 0.59,
+                "y": 0.305,
+                "width": 0.341,
+                "height": 0.077
+              },
+              {
+                "x": 0.15,
+                "y": 0.1,
+                "width": 0.368,
+                "height": 0.735
+              }
+            ],
+            "fields": [
+              {
+                "name": "quantity",
+                "value": 4,
+                "source": {
+                  "x": 0.596,
+                  "y": 0.408,
+                  "width": 0.147,
+                  "height": 0.058
+                },
+                "question": null,
+                "suggested": null
+              },
+              {
+                "name": "size",
+                "value": null,
+                "source": {
+                  "x": 0.602,
+                  "y": 0.488,
+                  "width": 0.154,
+                  "height": 0.062
+                },
+                "question": "Can you confirm the poster size is 24 x 36 inches?",
+                "suggested": "24x36"
+              },
+              {
+                "name": "stock",
+                "value": null,
+                "source": {
+                  "x": 0.604,
+                  "y": 0.562,
+                  "width": 0.288,
+                  "height": 0.155
+                },
+                "question": "Would you like the posters on satin or matte stock?",
+                "suggested": null
+              }
+            ]
+          }
+        ],
+        "rush": {
+          "value": false,
+          "source": null
+        },
+        "notes": []
+      },
+      "errors": []
+    }
+  ]
+}

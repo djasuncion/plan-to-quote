@@ -1,0 +1,81 @@
+{
+  "id": "d04",
+  "set": "dev",
+  "model": "claude-opus-5-5",
+  "date": "2026-11-29T05:37:07.319Z",
+  "hashes": {
+    "prompt": "9a08134813099b9a84ebf95ae863d0f0c5fae01e7a378dc6b67dcf943a94b6f5",
+    "schema": "e29adfc644ed5aa355e123362c837a93507026aab07f574a16775604d3e6641d",
+    "priceList": "5fd4f8dce971050aa16175f54441a02f9559989ca840a16f9278f4f0d72b7cbf",
+    "request": "5d4caccfbf1145f4d788bc210f45ba409e0f16c11cc95d37141141b3871bc373"
+  },
+  "attempts": [
+    {
+      "output": {
+        "lines": [
+          {
+            "id": "L1",
+            "product": "flyer",
+            "sources": [
+              {
+                "quote": "150 half letter flyers for the choir concert"
+              }
+            ],
+            "fields": [
+              {
+                "name": "quantity",
+                "value": null,
+                "source": {
+                  "quote": "the flyer count is 250"
+                },
+                "question": "Your message mentions both 150 and 250 flyers; how many would you like?",
+                "suggested": 250
+              },
+              {
+                "name": "size",
+                "value": "5.5x8.5",
+                "source": {
+                  "quote": "half letter"
+                },
+                "question": null,
+                "suggested": null
+              },
+              {
+                "name": "stock",
+                "value": "text",
+                "source": {
+                  "quote": "text stock"
+                },
+                "question": null,
+                "suggested": null
+              },
+              {
+                "name": "sides",
+                "value": 1,
+                "source": {
+                  "quote": "one side only"
+                },
+                "question": null,
+                "suggested": null
+              }
+            ]
+          }
+        ],
+        "rush": {
+          "value": false,
+          "source": null
+        },
+        "notes": [
+          {
+            "category": "product",
+            "text": "Customer asks for 20 printed mugs for the singers.",
+            "source": {
+              "quote": "20 printed mugs for the singers"
+            }
+          }
+        ]
+      },
+      "errors": []
+    }
+  ]
+}

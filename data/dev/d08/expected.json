@@ -1,0 +1,31 @@
+{
+  "id": "d08",
+  "lines": [
+    {
+      "id": "L1",
+      "product": "poster",
+      "fields": {
+        "quantity": 4,
+        "size": "24x36",
+        "stock": "satin"
+      }
+    }
+  ],
+  "questions": [
+    {
+      "line": "L1",
+      "field": "stock",
+      "kind": "ambiguity",
+      "answer": "satin"
+    },
+    {
+      "line": "L1",
+      "field": "size",
+      "kind": "image_size",
+      "answer": "24x36"
+    }
+  ],
+  "rush": false,
+  "notes": [],
+  "totalCents": 8800
+}

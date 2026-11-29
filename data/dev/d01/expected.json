@@ -1,0 +1,30 @@
+{
+  "id": "d01",
+  "lines": [
+    {
+      "id": "L1",
+      "product": "flyer",
+      "fields": {
+        "quantity": 200,
+        "size": "8.5x11",
+        "stock": "cover",
+        "sides": 2
+      }
+    },
+    {
+      "id": "L2",
+      "product": "banner",
+      "fields": {
+        "quantity": 1,
+        "width": 72,
+        "height": 36,
+        "material": "vinyl",
+        "grommets": true
+      }
+    }
+  ],
+  "questions": [],
+  "rush": true,
+  "notes": [],
+  "totalCents": 27488
+}

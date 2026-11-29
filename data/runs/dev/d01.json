@@ -1,0 +1,131 @@
+{
+  "id": "d01",
+  "set": "dev",
+  "model": "claude-opus-5-5",
+  "date": "2026-11-29T05:36:43.456Z",
+  "hashes": {
+    "prompt": "9a08134813099b9a84ebf95ae863d0f0c5fae01e7a378dc6b67dcf943a94b6f5",
+    "schema": "e29adfc644ed5aa355e123362c837a93507026aab07f574a16775604d3e6641d",
+    "priceList": "5fd4f8dce971050aa16175f54441a02f9559989ca840a16f9278f4f0d72b7cbf",
+    "request": "258538336a063e1fb1e9ed4a7407cfd046096f485fab986b085726e911172916"
+  },
+  "attempts": [
+    {
+      "output": {
+        "lines": [
+          {
+            "id": "L1",
+            "product": "flyer",
+            "sources": [
+              {
+                "quote": "200 flyers, letter size, on cover stock, printed front and back"
+              }
+            ],
+            "fields": [
+              {
+                "name": "quantity",
+                "value": 200,
+                "source": {
+                  "quote": "200 flyers"
+                },
+                "question": null,
+                "suggested": null
+              },
+              {
+                "name": "size",
+                "value": "8.5x11",
+                "source": {
+                  "quote": "letter size"
+                },
+                "question": null,
+                "suggested": null
+              },
+              {
+                "name": "stock",
+                "value": "cover",
+                "source": {
+                  "quote": "cover stock"
+                },
+                "question": null,
+                "suggested": null
+              },
+              {
+                "name": "sides",
+                "value": 2,
+                "source": {
+                  "quote": "printed front and back"
+                },
+                "question": null,
+                "suggested": null
+              }
+            ]
+          },
+          {
+            "id": "L2",
+            "product": "banner",
+            "sources": [
+              {
+                "quote": "one vinyl banner for the stall, 6 ft wide by 3 ft high, with grommets"
+              }
+            ],
+            "fields": [
+              {
+                "name": "quantity",
+                "value": 1,
+                "source": {
+                  "quote": "one vinyl banner"
+                },
+                "question": null,
+                "suggested": null
+              },
+              {
+                "name": "width",
+                "value": 72,
+                "source": {
+                  "quote": "6 ft wide"
+                },
+                "question": null,
+                "suggested": null
+              },
+              {
+                "name": "height",
+                "value": 36,
+                "source": {
+                  "quote": "3 ft high"
+                },
+                "question": null,
+                "suggested": null
+              },
+              {
+                "name": "material",
+                "value": "vinyl",
+                "source": {
+                  "quote": "vinyl"
+                },
+                "question": null,
+                "suggested": null
+              },
+              {
+                "name": "grommets",
+                "value": true,
+                "source": {
+                  "quote": "with grommets"
+                },
+                "question": null,
+                "suggested": null
+              }
+            ]
+          }
+        ],
+        "rush": {
+          "value": true,
+          "source": {
+            "quote": "Please put the whole order on rush service"
+          }
+        },
+        "notes": []
+      },
+      "errors": []
+    }
+  ]
+}

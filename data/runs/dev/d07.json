@@ -1,0 +1,91 @@
+{
+  "id": "d07",
+  "set": "dev",
+  "model": "claude-opus-5-5",
+  "date": "2026-11-29T05:37:31.465Z",
+  "hashes": {
+    "prompt": "9a08134813099b9a84ebf95ae863d0f0c5fae01e7a378dc6b67dcf943a94b6f5",
+    "schema": "e29adfc644ed5aa355e123362c837a93507026aab07f574a16775604d3e6641d",
+    "priceList": "5fd4f8dce971050aa16175f54441a02f9559989ca840a16f9278f4f0d72b7cbf",
+    "request": "deeba11cedc2319d82c8348c44bf16adbe3f762e5666d4f3c9ffb2dbd12b852b"
+  },
+  "attempts": [
+    {
+      "output": {
+        "lines": [
+          {
+            "id": "L1",
+            "product": "sticker",
+            "sources": [
+              {
+                "x": 0.621,
+                "y": 0.362,
+                "width": 0.256,
+                "height": 0.158
+              },
+              {
+                "quote": "Same label as on the jar"
+              }
+            ],
+            "fields": [
+              {
+                "name": "quantity",
+                "value": 100,
+                "source": {
+                  "x": 0.606,
+                  "y": 0.535,
+                  "width": 0.075,
+                  "height": 0.058
+                },
+                "question": null,
+                "suggested": null
+              },
+              {
+                "name": "width",
+                "value": null,
+                "source": {
+                  "x": 0.604,
+                  "y": 0.622,
+                  "width": 0.073,
+                  "height": 0.056
+                },
+                "question": "Please confirm the sticker width in inches: is it 2 inches?",
+                "suggested": 2
+              },
+              {
+                "name": "height",
+                "value": null,
+                "source": {
+                  "x": 0.715,
+                  "y": 0.635,
+                  "width": 0.076,
+                  "height": 0.056
+                },
+                "question": "Please confirm the sticker height in inches: is it 2 inches?",
+                "suggested": 2
+              },
+              {
+                "name": "material",
+                "value": "vinyl",
+                "source": {
+                  "x": 0.767,
+                  "y": 0.553,
+                  "width": 0.085,
+                  "height": 0.058
+                },
+                "question": null,
+                "suggested": null
+              }
+            ]
+          }
+        ],
+        "rush": {
+          "value": false,
+          "source": null
+        },
+        "notes": []
+      },
+      "errors": []
+    }
+  ]
+}

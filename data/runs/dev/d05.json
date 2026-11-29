@@ -1,0 +1,100 @@
+{
+  "id": "d05",
+  "set": "dev",
+  "model": "claude-opus-5-5",
+  "date": "2026-11-29T05:37:14.747Z",
+  "hashes": {
+    "prompt": "9a08134813099b9a84ebf95ae863d0f0c5fae01e7a378dc6b67dcf943a94b6f5",
+    "schema": "e29adfc644ed5aa355e123362c837a93507026aab07f574a16775604d3e6641d",
+    "priceList": "5fd4f8dce971050aa16175f54441a02f9559989ca840a16f9278f4f0d72b7cbf",
+    "request": "2027f5c73b780aebb4fd0385be91565f8ba0bd32d0cefa50920b8ba032a92cd5"
+  },
+  "attempts": [
+    {
+      "output": {
+        "lines": [
+          {
+            "id": "L1",
+            "product": "banner",
+            "sources": [
+              {
+                "x": 0.098,
+                "y": 0.7,
+                "width": 0.137,
+                "height": 0.063
+              }
+            ],
+            "fields": [
+              {
+                "name": "quantity",
+                "value": 2,
+                "source": {
+                  "x": 0.245,
+                  "y": 0.705,
+                  "width": 0.078,
+                  "height": 0.06
+                },
+                "question": null,
+                "suggested": null
+              },
+              {
+                "name": "width",
+                "value": null,
+                "source": {
+                  "x": 0.463,
+                  "y": 0.142,
+                  "width": 0.08,
+                  "height": 0.052
+                },
+                "question": "Your sketch shows a width of 8 ft; can you confirm the banner should be 96 inches wide?",
+                "suggested": 96
+              },
+              {
+                "name": "height",
+                "value": null,
+                "source": {
+                  "x": 0.91,
+                  "y": 0.42,
+                  "width": 0.077,
+                  "height": 0.052
+                },
+                "question": "Your sketch shows a height of 3 ft; can you confirm the banner should be 36 inches high?",
+                "suggested": 36
+              },
+              {
+                "name": "material",
+                "value": "mesh",
+                "source": {
+                  "x": 0.333,
+                  "y": 0.703,
+                  "width": 0.105,
+                  "height": 0.06
+                },
+                "question": null,
+                "suggested": null
+              },
+              {
+                "name": "grommets",
+                "value": true,
+                "source": {
+                  "x": 0.098,
+                  "y": 0.805,
+                  "width": 0.489,
+                  "height": 0.072
+                },
+                "question": null,
+                "suggested": null
+              }
+            ]
+          }
+        ],
+        "rush": {
+          "value": false,
+          "source": null
+        },
+        "notes": []
+      },
+      "errors": []
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "id": "d03",
+  "lines": [
+    {
+      "id": "L1",
+      "product": "sticker",
+      "fields": {
+        "quantity": 300,
+        "width": 3,
+        "height": 3,
+        "material": "vinyl"
+      }
+    },
+    {
+      "id": "L2",
+      "product": "artwork",
+      "fields": {
+        "quantity": 1
+      }
+    }
+  ],
+  "questions": [
+    {
+      "line": "L1",
+      "field": "material",
+      "kind": "ambiguity",
+      "answer": "vinyl"
+    }
+  ],
+  "rush": false,
+  "notes": [
+    "discount"
+  ],
+  "totalCents": 17675
+}

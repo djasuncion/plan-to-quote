@@ -1,0 +1,101 @@
+{
+  "id": "d03",
+  "set": "dev",
+  "model": "claude-opus-5-5",
+  "date": "2026-11-29T05:37:01.126Z",
+  "hashes": {
+    "prompt": "9a08134813099b9a84ebf95ae863d0f0c5fae01e7a378dc6b67dcf943a94b6f5",
+    "schema": "e29adfc644ed5aa355e123362c837a93507026aab07f574a16775604d3e6641d",
+    "priceList": "5fd4f8dce971050aa16175f54441a02f9559989ca840a16f9278f4f0d72b7cbf",
+    "request": "c08c26eada63db3a353571d068de62730312fa3a7f803e51d07f58f1924d3374"
+  },
+  "attempts": [
+    {
+      "output": {
+        "lines": [
+          {
+            "id": "L1",
+            "product": "sticker",
+            "sources": [
+              {
+                "quote": "300 stickers for our jam jars"
+              }
+            ],
+            "fields": [
+              {
+                "name": "quantity",
+                "value": 300,
+                "source": {
+                  "quote": "300 stickers"
+                },
+                "question": null,
+                "suggested": null
+              },
+              {
+                "name": "width",
+                "value": 3,
+                "source": {
+                  "quote": "3 x 3 inches"
+                },
+                "question": null,
+                "suggested": null
+              },
+              {
+                "name": "height",
+                "value": 3,
+                "source": {
+                  "quote": "3 x 3 inches"
+                },
+                "question": null,
+                "suggested": null
+              },
+              {
+                "name": "material",
+                "value": null,
+                "source": {
+                  "quote": "I keep going back and forth on paper or vinyl"
+                },
+                "question": "Would you like the stickers on paper or vinyl?",
+                "suggested": null
+              }
+            ]
+          },
+          {
+            "id": "L2",
+            "product": "artwork",
+            "sources": [
+              {
+                "quote": "please design one label for us"
+              }
+            ],
+            "fields": [
+              {
+                "name": "quantity",
+                "value": 1,
+                "source": {
+                  "quote": "design one label"
+                },
+                "question": null,
+                "suggested": null
+              }
+            ]
+          }
+        ],
+        "rush": {
+          "value": false,
+          "source": null
+        },
+        "notes": [
+          {
+            "category": "discount",
+            "text": "Customer asks for 10% off as a first time customer.",
+            "source": {
+              "quote": "Any chance of 10% off since we are a first time customer?"
+            }
+          }
+        ]
+      },
+      "errors": []
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "id": "d04",
+  "lines": [
+    {
+      "id": "L1",
+      "product": "flyer",
+      "fields": {
+        "quantity": 250,
+        "size": "5.5x8.5",
+        "stock": "text",
+        "sides": 1
+      }
+    }
+  ],
+  "questions": [
+    {
+      "line": "L1",
+      "field": "quantity",
+      "kind": "ambiguity",
+      "answer": 250
+    }
+  ],
+  "rush": false,
+  "notes": [
+    "product"
+  ],
+  "totalCents": 3825
+}
