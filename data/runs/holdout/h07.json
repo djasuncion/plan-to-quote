@@ -1,0 +1,150 @@
+{
+  "id": "h07",
+  "set": "holdout",
+  "model": "claude-opus-5-5",
+  "date": "2026-11-29T05:50:21.242Z",
+  "hashes": {
+    "prompt": "9a08134813099b9a84ebf95ae863d0f0c5fae01e7a378dc6b67dcf943a94b6f5",
+    "schema": "e29adfc644ed5aa355e123362c837a93507026aab07f574a16775604d3e6641d",
+    "priceList": "5fd4f8dce971050aa16175f54441a02f9559989ca840a16f9278f4f0d72b7cbf",
+    "request": "ca859d7e72da2579492d8e18aede1856801447c237451342abec52da24406ff2"
+  },
+  "attempts": [
+    {
+      "output": {
+        "lines": [
+          {
+            "id": "L1",
+            "product": "poster",
+            "sources": [
+              {
+                "x": 0.125,
+                "y": 0.828,
+                "width": 0.145,
+                "height": 0.047
+              }
+            ],
+            "fields": [
+              {
+                "name": "quantity",
+                "value": 3,
+                "source": {
+                  "x": 0.295,
+                  "y": 0.828,
+                  "width": 0.056,
+                  "height": 0.047
+                },
+                "question": null,
+                "suggested": null
+              },
+              {
+                "name": "size",
+                "value": null,
+                "source": {
+                  "x": 0.012,
+                  "y": 0.41,
+                  "width": 0.275,
+                  "height": 0.4
+                },
+                "question": "Can you confirm the poster size is 24 x 36 inches?",
+                "suggested": "24x36"
+              },
+              {
+                "name": "stock",
+                "value": null,
+                "source": {
+                  "x": 0.125,
+                  "y": 0.89,
+                  "width": 0.29,
+                  "height": 0.087
+                },
+                "question": "Would you like the posters on satin or matte stock?",
+                "suggested": null
+              }
+            ]
+          },
+          {
+            "id": "L2",
+            "product": "banner",
+            "sources": [
+              {
+                "x": 0.537,
+                "y": 0.573,
+                "width": 0.155,
+                "height": 0.05
+              }
+            ],
+            "fields": [
+              {
+                "name": "quantity",
+                "value": 6,
+                "source": {
+                  "x": 0.73,
+                  "y": 0.573,
+                  "width": 0.17,
+                  "height": 0.05
+                },
+                "question": null,
+                "suggested": null
+              },
+              {
+                "name": "width",
+                "value": null,
+                "source": {
+                  "x": 0.678,
+                  "y": 0.12,
+                  "width": 0.07,
+                  "height": 0.04
+                },
+                "question": "Can you confirm the banner width is 72 inches?",
+                "suggested": 72
+              },
+              {
+                "name": "height",
+                "value": null,
+                "source": {
+                  "x": 0.932,
+                  "y": 0.313,
+                  "width": 0.06,
+                  "height": 0.037
+                },
+                "question": "Can you confirm the banner height is 36 inches?",
+                "suggested": 36
+              },
+              {
+                "name": "material",
+                "value": "mesh",
+                "source": {
+                  "x": 0.538,
+                  "y": 0.653,
+                  "width": 0.08,
+                  "height": 0.045
+                },
+                "question": null,
+                "suggested": null
+              },
+              {
+                "name": "grommets",
+                "value": true,
+                "source": {
+                  "x": 0.538,
+                  "y": 0.718,
+                  "width": 0.295,
+                  "height": 0.048
+                },
+                "question": null,
+                "suggested": null
+              }
+            ]
+          }
+        ],
+        "rush": {
+          "value": false,
+          "source": null
+        },
+        "notes": []
+      },
+      "errors": []
+    }
+  ]
+}

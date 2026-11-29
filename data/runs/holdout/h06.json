@@ -1,0 +1,147 @@
+{
+  "id": "h06",
+  "set": "holdout",
+  "model": "claude-opus-5-5",
+  "date": "2026-11-29T05:50:12.739Z",
+  "hashes": {
+    "prompt": "9a08134813099b9a84ebf95ae863d0f0c5fae01e7a378dc6b67dcf943a94b6f5",
+    "schema": "e29adfc644ed5aa355e123362c837a93507026aab07f574a16775604d3e6641d",
+    "priceList": "5fd4f8dce971050aa16175f54441a02f9559989ca840a16f9278f4f0d72b7cbf",
+    "request": "662424c39bb7e9a741820dc525847520cb6b25a34ce04ca0abfa71390fe6335f"
+  },
+  "attempts": [
+    {
+      "output": {
+        "lines": [
+          {
+            "id": "L1",
+            "product": "flyer",
+            "sources": [
+              {
+                "quote": "Flyers first. I need 500, size 5.5x8.5, text stock."
+              }
+            ],
+            "fields": [
+              {
+                "name": "quantity",
+                "value": 500,
+                "source": {
+                  "quote": "I need 500"
+                },
+                "question": null,
+                "suggested": null
+              },
+              {
+                "name": "size",
+                "value": "5.5x8.5",
+                "source": {
+                  "quote": "size 5.5x8.5"
+                },
+                "question": null,
+                "suggested": null
+              },
+              {
+                "name": "stock",
+                "value": "text",
+                "source": {
+                  "quote": "text stock"
+                },
+                "question": null,
+                "suggested": null
+              },
+              {
+                "name": "sides",
+                "value": null,
+                "source": null,
+                "question": "Should the flyers be printed on one side or two sides?",
+                "suggested": null
+              }
+            ]
+          },
+          {
+            "id": "L2",
+            "product": "artwork",
+            "sources": [
+              {
+                "quote": "please have your designer create the artwork for the flyer"
+              }
+            ],
+            "fields": [
+              {
+                "name": "quantity",
+                "value": 1,
+                "source": {
+                  "quote": "count that as one design job"
+                },
+                "question": null,
+                "suggested": null
+              }
+            ]
+          },
+          {
+            "id": "L3",
+            "product": "banner",
+            "sources": [
+              {
+                "quote": "one vinyl banner with grommets"
+              }
+            ],
+            "fields": [
+              {
+                "name": "quantity",
+                "value": 1,
+                "source": {
+                  "quote": "one vinyl banner"
+                },
+                "question": null,
+                "suggested": null
+              },
+              {
+                "name": "width",
+                "value": null,
+                "source": {
+                  "quote": "14 ft wide"
+                },
+                "question": "You asked for a banner 14 ft (168 inches) wide, but our banners can be 24 to 120 inches wide; what width would you like?",
+                "suggested": null
+              },
+              {
+                "name": "height",
+                "value": 36,
+                "source": {
+                  "quote": "3 ft high"
+                },
+                "question": null,
+                "suggested": null
+              },
+              {
+                "name": "material",
+                "value": "vinyl",
+                "source": {
+                  "quote": "vinyl"
+                },
+                "question": null,
+                "suggested": null
+              },
+              {
+                "name": "grommets",
+                "value": true,
+                "source": {
+                  "quote": "with grommets"
+                },
+                "question": null,
+                "suggested": null
+              }
+            ]
+          }
+        ],
+        "rush": {
+          "value": false,
+          "source": null
+        },
+        "notes": []
+      },
+      "errors": []
+    }
+  ]
+}

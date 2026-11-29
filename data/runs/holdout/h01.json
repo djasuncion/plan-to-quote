@@ -1,0 +1,93 @@
+{
+  "id": "h01",
+  "set": "holdout",
+  "model": "claude-opus-5-5",
+  "date": "2026-11-29T05:49:29.108Z",
+  "hashes": {
+    "prompt": "9a08134813099b9a84ebf95ae863d0f0c5fae01e7a378dc6b67dcf943a94b6f5",
+    "schema": "e29adfc644ed5aa355e123362c837a93507026aab07f574a16775604d3e6641d",
+    "priceList": "5fd4f8dce971050aa16175f54441a02f9559989ca840a16f9278f4f0d72b7cbf",
+    "request": "64b74a3646be6c2878b52ce41510b41e87ed6089afd1dc3a6ec2dac0cd7cce1e"
+  },
+  "attempts": [
+    {
+      "output": {
+        "lines": [
+          {
+            "id": "L1",
+            "product": "poster",
+            "sources": [
+              {
+                "quote": "12 posters, 18x24 in"
+              }
+            ],
+            "fields": [
+              {
+                "name": "quantity",
+                "value": 12,
+                "source": {
+                  "quote": "12 posters"
+                },
+                "question": null,
+                "suggested": null
+              },
+              {
+                "name": "size",
+                "value": "18x24",
+                "source": {
+                  "quote": "18x24 in"
+                },
+                "question": null,
+                "suggested": null
+              },
+              {
+                "name": "stock",
+                "value": null,
+                "source": {
+                  "quote": "I honestly can't decide between satin and matte"
+                },
+                "question": "Would you like the posters on satin or matte stock?",
+                "suggested": null
+              }
+            ]
+          },
+          {
+            "id": "L2",
+            "product": "business_card",
+            "sources": [
+              {
+                "quote": "business cards for me"
+              }
+            ],
+            "fields": [
+              {
+                "name": "quantity",
+                "value": 500,
+                "source": {
+                  "quote": "500 of those"
+                },
+                "question": null,
+                "suggested": null
+              },
+              {
+                "name": "sides",
+                "value": 2,
+                "source": {
+                  "quote": "printed on both sides"
+                },
+                "question": null,
+                "suggested": null
+              }
+            ]
+          }
+        ],
+        "rush": {
+          "value": false,
+          "source": null
+        },
+        "notes": []
+      },
+      "errors": []
+    }
+  ]
+}

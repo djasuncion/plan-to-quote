@@ -1,0 +1,131 @@
+{
+  "id": "h02",
+  "set": "holdout",
+  "model": "claude-opus-5-5",
+  "date": "2026-11-29T05:49:37.465Z",
+  "hashes": {
+    "prompt": "9a08134813099b9a84ebf95ae863d0f0c5fae01e7a378dc6b67dcf943a94b6f5",
+    "schema": "e29adfc644ed5aa355e123362c837a93507026aab07f574a16775604d3e6641d",
+    "priceList": "5fd4f8dce971050aa16175f54441a02f9559989ca840a16f9278f4f0d72b7cbf",
+    "request": "5f861f872d7f111d2467002ba1b21f6ef0ac201e436932b726ed9206dd097e4e"
+  },
+  "attempts": [
+    {
+      "output": {
+        "lines": [
+          {
+            "id": "L1",
+            "product": "flyer",
+            "sources": [
+              {
+                "quote": "150 flyers, 5.5 x 8.5, on your ordinary text stock, printed on one side only"
+              }
+            ],
+            "fields": [
+              {
+                "name": "quantity",
+                "value": null,
+                "source": {
+                  "quote": "150 flyers"
+                },
+                "question": "Your subject line says 125 flyers but your message says 150, so how many flyers would you like?",
+                "suggested": 150
+              },
+              {
+                "name": "size",
+                "value": "5.5x8.5",
+                "source": {
+                  "quote": "5.5 x 8.5"
+                },
+                "question": null,
+                "suggested": null
+              },
+              {
+                "name": "stock",
+                "value": "text",
+                "source": {
+                  "quote": "text stock"
+                },
+                "question": null,
+                "suggested": null
+              },
+              {
+                "name": "sides",
+                "value": 1,
+                "source": {
+                  "quote": "printed on one side only"
+                },
+                "question": null,
+                "suggested": null
+              }
+            ]
+          },
+          {
+            "id": "L2",
+            "product": "banner",
+            "sources": [
+              {
+                "quote": "1 vinyl banner for the front gate"
+              }
+            ],
+            "fields": [
+              {
+                "name": "quantity",
+                "value": 1,
+                "source": {
+                  "quote": "1 vinyl banner"
+                },
+                "question": null,
+                "suggested": null
+              },
+              {
+                "name": "width",
+                "value": null,
+                "source": {
+                  "quote": "Wide enough to look right on the gate"
+                },
+                "question": "How wide should the banner be, in whole inches from 24 to 120?",
+                "suggested": null
+              },
+              {
+                "name": "height",
+                "value": 36,
+                "source": {
+                  "quote": "3 ft tall"
+                },
+                "question": null,
+                "suggested": null
+              },
+              {
+                "name": "material",
+                "value": "vinyl",
+                "source": {
+                  "quote": "vinyl"
+                },
+                "question": null,
+                "suggested": null
+              },
+              {
+                "name": "grommets",
+                "value": true,
+                "source": {
+                  "quote": "with grommets"
+                },
+                "question": null,
+                "suggested": null
+              }
+            ]
+          }
+        ],
+        "rush": {
+          "value": true,
+          "source": {
+            "quote": "please put the order through as a rush"
+          }
+        },
+        "notes": []
+      },
+      "errors": []
+    }
+  ]
+}

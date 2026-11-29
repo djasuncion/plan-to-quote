@@ -1,0 +1,88 @@
+{
+  "id": "h09",
+  "set": "holdout",
+  "model": "claude-opus-5-5",
+  "date": "2026-11-29T05:50:38.300Z",
+  "hashes": {
+    "prompt": "9a08134813099b9a84ebf95ae863d0f0c5fae01e7a378dc6b67dcf943a94b6f5",
+    "schema": "e29adfc644ed5aa355e123362c837a93507026aab07f574a16775604d3e6641d",
+    "priceList": "5fd4f8dce971050aa16175f54441a02f9559989ca840a16f9278f4f0d72b7cbf",
+    "request": "fdbaf98efe37c1a40583ca34ef5594b23b8bc90a005ac1ba6c4119c2ada783b7"
+  },
+  "attempts": [
+    {
+      "output": {
+        "lines": [
+          {
+            "id": "L1",
+            "product": "sticker",
+            "sources": [
+              {
+                "x": 0.14,
+                "y": 0.685,
+                "width": 0.26,
+                "height": 0.046
+              }
+            ],
+            "fields": [
+              {
+                "name": "quantity",
+                "value": null,
+                "source": {
+                  "x": 0.14,
+                  "y": 0.685,
+                  "width": 0.26,
+                  "height": 0.046
+                },
+                "question": "Your drawing says 30 stickers, but our minimum is 50, so how many would you like?",
+                "suggested": null
+              },
+              {
+                "name": "width",
+                "value": null,
+                "source": {
+                  "x": 0.373,
+                  "y": 0.595,
+                  "width": 0.07,
+                  "height": 0.031
+                },
+                "question": "Your drawing shows a width of 2 inches; can you confirm the sticker width?",
+                "suggested": 2
+              },
+              {
+                "name": "height",
+                "value": null,
+                "source": {
+                  "x": 0.634,
+                  "y": 0.347,
+                  "width": 0.071,
+                  "height": 0.032
+                },
+                "question": "Your drawing shows a height of 3 inches; can you confirm the sticker height?",
+                "suggested": 3
+              },
+              {
+                "name": "material",
+                "value": "paper",
+                "source": {
+                  "x": 0.14,
+                  "y": 0.772,
+                  "width": 0.134,
+                  "height": 0.038
+                },
+                "question": null,
+                "suggested": null
+              }
+            ]
+          }
+        ],
+        "rush": {
+          "value": false,
+          "source": null
+        },
+        "notes": []
+      },
+      "errors": []
+    }
+  ]
+}
