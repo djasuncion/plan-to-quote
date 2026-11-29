@@ -30,7 +30,7 @@ The browser cannot read new requests, and the page says so.
 - AI reading: Claude Code on the owner's PC through `claude -p`, existing plan only.
 - Hosting: Vercel Hobby, project created by the owner.
 
-**Hosting risk:** [Vercel's terms](https://vercel.com/legal/terms) limit Hobby to "personal or non-commercial use" and allow removal without notice. The parts read on 2026-11-29 did not define "commercial", and a site meant to win clients may count. So the build stays host-neutral: plain static files, no Vercel functions or Vercel-only packages. GitHub Pages is the fallback, since [its terms](https://docs.github.com/en/site-policy/github-terms/github-terms-for-additional-products-and-features) name project showcases as its purpose.
+**Hosting risk, known when the owner chose Vercel:** [Vercel's terms](https://vercel.com/legal/terms) limit Hobby to "personal or non-commercial use" and allow removal without notice. The parts read on 2026-11-29 did not define "commercial", and a site meant to win clients may count. So the build stays host-neutral: plain static files, no Vercel functions or Vercel-only packages. GitHub Pages is the fallback, since [its terms](https://docs.github.com/en/site-policy/github-terms/github-terms-for-additional-products-and-features) name project showcases as its purpose.
 
 ## Commands
 
@@ -79,7 +79,7 @@ All prices are invented, in USD. Rates are integer mills (1,000 mills = $1.00).
 
 Rules:
 
-1. Line = rate × quantity × multiplier, kept exact and rounded once to the cent, half up. Dimensions are whole inches. Banner area is width × height / 144.
+1. Line = rate × quantity × multiplier, kept exact and rounded once to the cent, half up. Dimensions are whole inches. Banner area is width × height / 144. Multipliers use that line's own quantity, never a sum across lines, and apply to the whole rate, including grommets, two sides and stock.
 2. Subtotal = sum of rounded lines.
 3. Rush, if requested: 25% of the subtotal, rounded half up to the cent.
 4. If subtotal plus rush is under $30.00, a minimum-order line brings it to $30.00. An empty quote totals $0.00.
@@ -91,6 +91,8 @@ Worked examples, which are also tests:
 - 200 flyers, 8.5x11, cover, two sides: 470 × 200 × 85% = 79,900 mills = **$79.90**
 - 1 banner, 72 x 36 in, vinyl, grommets: 18 × 7500 + 5000 = 140,000 mills = **$140.00**
 - Both with rush: subtotal $219.90, rush $54.98 (from 54.975), total **$274.88**
+- 5 of that banner: 140,000 × 5 × 90% = 630,000 mills = **$630.00**
+- 300 vinyl stickers, 3 x 3 in: 630 × 300 × 75% = 141,750 mills = **$141.75**
 - 50 paper stickers, 2 x 2 in: $8.00, minimum-order line $22.00, total **$30.00**
 
 ## Reading contract
@@ -116,9 +118,9 @@ A run that fails the schema or source checks may be retried once. If it fails ag
 
 ### Running the AI
 
-`scripts/read.ts` calls `claude -p` with a fixed model ID, no tools, no MCP servers, no saved session, and user and project customizations off, so private notes cannot reach the output. Each request is a separate call. The first build task proves that this works with an image input. `--bare` is not allowed, since it needs an API key.
+`scripts/read.ts` calls `claude -p` with a fixed model ID, no tools, no MCP servers, no saved session, and user and project customizations off, so private notes cannot reach the output. Each request is a separate call. The first build task proves that this works with an image input. If images need a file tool, the fallback is `--restricted --strict-mcp-config --tools Read` in a temporary folder that holds only that image. `--bare` is not allowed, since it needs an API key.
 
-Only the prompt, the product options without prices, and the request are sent. Expected answers are never sent. Each saved run records model, date, raw output, retry count, and the SHA-256 of the prompt, schema, price list and request.
+Only the prompt, the product options without prices, and the request are sent. Expected answers are never sent. Each saved run records model, date, raw output, retry count, and the SHA-256 of the prompt, schema, price list and request. Text is hashed with LF line endings and images as raw bytes, so Windows and CI agree. The first task adds `.gitattributes` with `* text=auto eol=lf`.
 
 ## Test data and holdout
 
@@ -136,7 +138,7 @@ Only the prompt, the product options without prices, and the request are sent. E
 
 1. Finish tuning on dev. Commit the prompt, schema, price list and reading code.
 2. Run `npm run read -- --set holdout` once and commit all 12 runs. The command refuses to run when a complete holdout set exists. After a crash or usage limit it resumes only the missing requests, with the same hashes.
-3. `npm run score` fails if any recorded hash differs from the current files.
+3. `npm run score` fails if any holdout run's hash differs from the current files. Stale dev runs are reported without failing, so prompt changes can still merge.
 4. If the pass marks are missed, do not tune and rerun. Write the misses in `docs/REPORT.md`, leave the pull request open and stop. The owner decides.
 
 ## Scoring
@@ -238,3 +240,4 @@ export function rushCents(subtotalCents: number): number {
 
 1. Are rendered "photos" acceptable ($0, unattended, drafted above), or will you photograph props? Rendered ones are easier to read than phone photos, so the score is less convincing.
 2. Is the name "Quoinbury Press" acceptable? A quick web search is not a trademark check.
+3. The shared rules say the holdout never goes in a prompt. Scoring needs the request files, never the expected answers, sent to Claude once in the final run. Approving this spec approves that reading.
