@@ -1,3 +1,8 @@
 # Decisions
 
 One line each, newest last: `YYYY-MM-DD: decision. Why.`
+2026-11-29: the owner approved docs/SPEC.md with the recommended options, by running the approval script themselves. For the final score only, once code and prompts are frozen, holdout input files may be sent to Claude once, never the expected answers, with no tuning afterward.
+2026-11-29: the approved spec says a separate session writes the holdout; a fresh subagent does it instead, checked by a second one. The shared rules settle this and win over the spec.
+2026-11-29: "photos" are rendered images and the shop is Quoinbury Press, the spec's recommended options. No trademark check was done.
+2026-11-29: `claude -p` reads an image with `--tools "" --safe-mode --strict-mcp-config --setting-sources ""`, so the Read-tool fallback is not used. Tested with a generated image.
+2026-11-29: tasks 1 and 2 share the first pull request, since the first one must carry `package.json`, `verify` and `score` and needs something to check.

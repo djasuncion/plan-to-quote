@@ -1,0 +1,13 @@
+# Tasks
+
+- [x] 1 foundation: `npm run verify` and `npm run score` pass on CI with no runs; a `claude -p` call reads an image
+- [x] 2 pricing: worked examples pass, 100% branch coverage on `src/pricing/`
+- [ ] 3 reading: contract tests reject prices, unknown keys, bad quotes and boxes; image sizes always become questions
+- [ ] 4 data: 8 dev requests with hand-worked totals
+- [ ] Checkpoint: verify passes, PRs merged
+- [ ] 5 scorer: made-up runs get known scores
+- [ ] 6 tuning: dev runs saved with hashes
+- [ ] 7 ui: Playwright flow, no network while repricing, keyboard and axe checks, checked in a real browser
+- [ ] Checkpoint: demo works end to end
+- [ ] 8 final run: 12 holdout runs, scored once
+- [ ] 9 report: REPORT, README, CHANGELOG, handoff

@@ -1,0 +1,36 @@
+{
+  "shop": "Quoinbury Press (invented, demo data)",
+  "currency": "USD",
+  "rushPercent": 25,
+  "minimumCents": 3000,
+  "businessCard": { "perPiece": { "250": 120, "500": 90, "1000": 60 }, "twoSides": 20 },
+  "flyer": {
+    "minimum": 25,
+    "size": { "5.5x8.5": 180, "8.5x11": 320 },
+    "stock": { "text": 0, "cover": 90 },
+    "twoSides": 60,
+    "tiers": [[25, 100], [100, 85], [500, 70]]
+  },
+  "poster": {
+    "minimum": 1,
+    "size": { "18x24": 12000, "24x36": 22000 },
+    "stock": { "satin": 0, "matte": 1500 },
+    "tiers": [[1, 100], [10, 90]]
+  },
+  "banner": {
+    "minimum": 1,
+    "minInches": 24,
+    "maxInches": 120,
+    "perSquareFoot": { "vinyl": 7500, "mesh": 9000 },
+    "grommets": 5000,
+    "tiers": [[1, 100], [5, 90]]
+  },
+  "sticker": {
+    "minimum": 50,
+    "minInches": 1,
+    "maxInches": 6,
+    "perSquareInch": { "paper": 40, "vinyl": 70 },
+    "tiers": [[50, 100], [250, 75], [1000, 60]]
+  },
+  "artwork": { "minimum": 1, "perPiece": 35000 }
+}
